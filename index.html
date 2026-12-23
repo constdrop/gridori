@@ -203,6 +203,7 @@
 <dialog id="help-dialog" aria-labelledby="help-title">
   <button class="close-dialog" onclick="closeAppDialog()" autofocus>閉じる</button>
   <h2 id="help-title">グリどりの使い方</h2>
+  <p><a href="help.html" target="_blank" rel="noopener">詳しい使い方（別タブ）</a></p>
   <ol>
     <li>左側から壁や部品を追加します。起動時のサンプル壁は、不要なら選択して削除できます。</li>
     <li>図面上でドラッグして配置します。壁は455mmグリッドや他の壁へ吸着します。</li>
@@ -224,12 +225,11 @@
   <p>壁を選び、右側で別の平行な壁を指定すると内寸・外寸を追加できます。壁IDで測定先を確認してください。</p>
   <p>「印刷 / PDF」は図面だけをA4横に収めます。固定縮尺ではありません。再編集にはPDFではなくJSONを使用します。</p>
   <p>元に戻す機能はありません。建具・設備は配置後の壁移動に自動追従しません。</p>
-  <p><a href="README.md" target="_blank" rel="noopener">詳しい操作説明（README・別タブ）</a></p>
 </dialog>
 <dialog id="about-dialog" aria-labelledby="about-title">
   <button class="close-dialog" onclick="closeAppDialog()" autofocus>閉じる</button>
   <h2 id="about-title">グリどり（gridori）</h2>
-  <p><strong>v0.2.0</strong></p>
+  <p><strong>v0.2.1</strong></p>
   <p><a href="CHANGELOG.md" target="_blank" rel="noopener">変更履歴（別タブ）</a></p>
   <p>壁をグリッドに配置することで間取りを作図する、ブラウザで動作する2Dのグリッド間取りエディタです。</p>
   <p>日本の家屋で使われる910mmモジュールを基本とし、壁・建具・住宅設備を配置して平面図を作成できます。</p>
